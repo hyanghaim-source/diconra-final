@@ -1,0 +1,6 @@
+{
+  "name": "PAGEWORK",
+  "description": "PAGEWORK(페이지워크) 자체 제작 문구샵 온라인 결제 마켓플레이스",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
